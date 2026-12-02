@@ -2489,6 +2489,61 @@ body[data-page="home"] section[id] {
   line-height: 1.5;
 }
 
+.news-item-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.news-item-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.news-item-links a:hover {
+  color: var(--cobalt);
+  border-color: var(--cobalt);
+}
+
+.news-month-items .news-item--with-thumb {
+  align-items: center;
+}
+
+.news-item-thumb {
+  display: block;
+  width: 64px;
+  aspect-ratio: 612 / 792;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--line);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.news-item-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.news-item:hover .news-item-thumb,
+.news-item-thumb:hover {
+  border-color: var(--cobalt);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(23, 26, 28, 0.08);
+}
+
 .news-item-meta {
   color: var(--muted);
   font-size: 12px;
@@ -4303,6 +4358,10 @@ body[data-page="lab"] .copyright {
 
   .news-item-sub {
     font-size: 12px;
+  }
+
+  .news-item-thumb {
+    width: 52px;
   }
 
   .publication-summary {
