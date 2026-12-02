@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 36" role="img" aria-label="CVPR">
+  <rect x="0" y="3" width="4" height="30" rx="2" fill="#0057a3"/>
+  <text x="12" y="21" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0.04em" fill="#0f2744">CVPR</text>
+  <text x="12" y="32" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="0.12em" fill="#0057a3">IEEE / CVF</text>
+</svg>
